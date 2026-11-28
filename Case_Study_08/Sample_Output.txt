@@ -1,0 +1,30 @@
+Case Study 08 - Verified Terminal Execution Output
+Test Scenario: Normal (31-day month starting on Thursday=4)
+Sample Inputs Provided (in sequence):
+  Input 1: 'October 2026'
+  Input 2: '4'
+  Input 3: '31'
+
+--- Program Output ---
+=======================================================
+            NESTED LOOP CALENDAR GENERATOR
+=======================================================
+Enter month & year label (e.g., October 2026): 
+Weekday Codes: 1=Mon, 2=Tue, 3=Wed, 4=Thu, 5=Fri, 6=Sat, 7=Sun
+Enter starting weekday number (1 to 7): Enter number of days in the month (28, 29, 30, or 31): 
+===================================
+           October 2026            
+===================================
+ Mon  Tue  Wed  Thu  Fri  Sat  Sun 
+-----------------------------------
+                  1    2    3    4 
+   5    6    7    8    9   10   11 
+  12   13   14   15   16   17   18 
+  19   20   21   22   23   24   25 
+  26   27   28   29   30   31      
+-----------------------------------
+Starts on      : Thu
+Total Days     : 31
+Weeks Spanned  : 5
+Weekend Days   : 9
+===================================

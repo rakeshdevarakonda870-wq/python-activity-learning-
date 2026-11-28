@@ -1,0 +1,7 @@
+# Test Cases — Case Study 02: Railway Fare and Reservation Calculator (PDF #6)
+
+| Test ID | Test Type | Inputs Provided | Expected Output | Actual Observed Result | Status |
+| :--- | :--- | :--- | :--- | :--- | :---: |
+| **TC-01** | Normal Valid Input | Passengers: `3`, Distance: `350` km, Class: `2` (3A)<br>P1: `Aarav`, `24`, `N`<br>P2: `Meera`, `65`, `N`<br>P3: `Rohan`, `10`, `Y` | Base 3A fare = ₹`792.00`.<br>Aarav: ₹`832.00`; Meera (40% off): ₹`515.20`; Rohan (50% off, cancelled): Paid ₹`436.00`, Penalty ₹`120.00`, Refund ₹`316.00`.<br>Net retained: ₹`1467.20`. | All individual fares, cancellation penalty (`120.00`), refund (`316.00`), and net retained fare (`1467.20`) matched expected values. | **PASS** |
+| **TC-02** | Boundary Condition | Passengers: `1`, Distance: `100` km, Class: `1` (SL)<br>P1: `Kiran`, `4`, `Y` | Base SL fare = ₹`120.00`.<br>Child `< 5` gets 100% free (Fare `0.00`, ResFee `0.00`).<br>Cancellation penalty capped at `0.00`, Refund `0.00`. | Displayed `Child Free (100%)`, Paid ₹`0.00`, Penalty ₹`0.00`, Refund ₹`0.00`. | **PASS** |
+| **TC-03** | Invalid Input Recovery | Count: `0` → `1`, Distance: `-5` → `50`, Class: `9` → `1`<br>Name: `""` → `Diya`, Age: `150` → `30`, Cancel: `X` → `N` | Rejects each invalid entry with clear messages and computes `Diya` SL 50 km fare: ₹`60.00` + ₹`20.00` = ₹`80.00`. | Recovered from all 6 invalid inputs and printed `Diya` Confirmed fare ₹`80.00`. | **PASS** |

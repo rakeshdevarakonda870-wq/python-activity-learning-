@@ -1,0 +1,57 @@
+Case Study 04 - Verified Terminal Execution Output
+Test Scenario: Normal (Deposit, Valid Withdraw, Check Balance, Exit)
+Sample Inputs Provided (in sequence):
+  Input 1: '5000'
+  Input 2: '1'
+  Input 3: '2500'
+  Input 4: '2'
+  Input 5: '3000'
+  Input 6: '3'
+  Input 7: '4'
+
+--- Program Output ---
+=================================================================
+               ATM TRANSACTION SEQUENCE SIMULATOR
+=================================================================
+Enter initial account balance (minimum Rs. 500.00): 
+--- ATM MENU ---
+1. Deposit Money
+2. Withdraw Money
+3. Check Current Balance
+4. Exit & Show Transaction Summary
+Select an option (1-4): Enter deposit amount (Rs.): Deposit Successful! Updated Balance: Rs. 7500.00
+
+--- ATM MENU ---
+1. Deposit Money
+2. Withdraw Money
+3. Check Current Balance
+4. Exit & Show Transaction Summary
+Select an option (1-4): Enter withdrawal amount (multiple of 100): Withdrawal Successful! Remaining Balance: Rs. 4500.00
+
+--- ATM MENU ---
+1. Deposit Money
+2. Withdraw Money
+3. Check Current Balance
+4. Exit & Show Transaction Summary
+Select an option (1-4): Current Available Balance: Rs. 4500.00
+Remaining Daily Withdrawal Limit: Rs. 37000.00
+
+--- ATM MENU ---
+1. Deposit Money
+2. Withdraw Money
+3. Check Current Balance
+4. Exit & Show Transaction Summary
+Select an option (1-4): 
+==================================================================================
+                            ATM TRANSACTION SUMMARY
+==================================================================================
+Tx#  Type          Amount(Rs)  Status    Remark                    Balance(Rs)
+----------------------------------------------------------------------------------
+1    DEPOSIT          2500.00  SUCCESS   Credited                      7500.00
+2    WITHDRAW         3000.00  SUCCESS   Dispensed                     4500.00
+----------------------------------------------------------------------------------
+Total Attempts       : 2 (Accepted: 2, Rejected: 0)
+Total Deposited      : Rs. 2500.00
+Total Withdrawn      : Rs. 3000.00
+Closing Balance      : Rs. 4500.00
+==================================================================================

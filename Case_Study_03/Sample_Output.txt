@@ -1,0 +1,34 @@
+Case Study 03 - Verified Terminal Execution Output
+Test Scenario: Normal (Below threshold: 52/80, target 75%)
+Sample Inputs Provided (in sequence):
+  Input 1: '80'
+  Input 2: '52'
+  Input 3: '75'
+
+--- Program Output ---
+=================================================================
+             ATTENDANCE RECOVERY COMPUTATION SYSTEM
+=================================================================
+Enter total classes conducted so far (> 0): Enter classes attended so far (0 to total): Enter required eligibility percentage (e.g., 75): 
+-----------------------------------------------------------------
+Total Classes Conducted : 80
+Classes Attended        : 52
+Current Attendance      : 65.00%
+Eligibility Threshold   : 75.00%
+-----------------------------------------------------------------
+STATUS: NOT ELIGIBLE (Shortfall of 10.00%).
+
+--- Recovery Analysis Across Future Attendance Scenarios ---
+
+Scenario: 100% Future Attendance (Every class)
+  -> Future classes needed : 32 (attend 32 of them)
+  -> Projected total       : 84/112 (75.00%)
+
+Scenario: 90% Future Attendance (9 of 10 classes)
+  -> Future classes needed : 48 (attend 44 of them)
+  -> Projected total       : 96/128 (75.00%)
+
+Scenario: 80% Future Attendance (4 of 5 classes)
+  -> Future classes needed : 144 (attend 116 of them)
+  -> Projected total       : 168/224 (75.00%)
+=================================================================

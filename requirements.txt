@@ -1,0 +1,2 @@
+# No external Python libraries are required for this assignment.
+# All 10 case studies run using Python 3 built-in features only (tested on Python 3.9.6).

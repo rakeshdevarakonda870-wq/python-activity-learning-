@@ -1,0 +1,18 @@
+Case Study 07 - Verified Terminal Execution Output
+Test Scenario: Normal (Beneficial RLE compression)
+Sample Inputs Provided (in sequence):
+  Input 1: 'AAAAABBBCCDAA'
+
+--- Program Output ---
+=================================================================
+         TEXT COMPRESSION USING CHARACTER RUNS (RLE)
+=================================================================
+Enter the string to compress (non-empty): 
+-----------------------------------------------------------------
+Original String       : AAAAABBBCCDAA
+Encoded String (RLE)  : A5B3C2D1A2
+Total Character Runs  : 5
+Original Length       : 13 character(s)
+Encoded Length        : 10 character(s)
+Compression Result    : BENEFICIAL (Saved 3 char(s), 23.08% smaller)
+=================================================================

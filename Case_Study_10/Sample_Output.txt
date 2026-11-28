@@ -1,0 +1,54 @@
+Case Study 10 - Verified Terminal Execution Output
+Test Scenario: Normal + Audit Detection (4 items: valid, reorder, duplicate ID, negative price/stock)
+Sample Inputs Provided (in sequence):
+  Input 1: '4'
+  Input 2: 'P101'
+  Input 3: 'Mouse'
+  Input 4: '450'
+  Input 5: '25'
+  Input 6: 'P102'
+  Input 7: 'Keyboard'
+  Input 8: '850'
+  Input 9: '5'
+  Input 10: 'P101'
+  Input 11: 'DuplicateMouse'
+  Input 12: '400'
+  Input 13: '10'
+  Input 14: 'P103'
+  Input 15: 'Monitor'
+  Input 16: '-5000'
+  Input 17: '-2'
+
+--- Program Output ---
+==============================================================================
+                 TUPLE-BASED PRODUCT CATALOGUE AUDIT
+==============================================================================
+Enter number of product records to audit (1 to 15): 
+--- Product Record 1 ---
+Enter Product ID (e.g., P101): Enter Product Name: Enter Unit Price (Rs.): Enter Stock Quantity (integer): 
+--- Product Record 2 ---
+Enter Product ID (e.g., P101): Enter Product Name: Enter Unit Price (Rs.): Enter Stock Quantity (integer): 
+--- Product Record 3 ---
+Enter Product ID (e.g., P101): Enter Product Name: Enter Unit Price (Rs.): Enter Stock Quantity (integer): 
+--- Product Record 4 ---
+Enter Product ID (e.g., P101): Enter Product Name: Enter Unit Price (Rs.): Enter Stock Quantity (integer): 
+==============================================================================
+                          CATALOGUE AUDIT REPORT
+==============================================================================
+
+[1] Valid Inventory Records:
+  ID      Product Name         Price(Rs)   Stock     Value(Rs)  Status        
+  --------------------------------------------------------------------------
+  P101    Mouse                   450.00      25      11250.00  OK            
+  P102    Keyboard                850.00       5       4250.00  REORDER       
+
+  Total Valid Records       : 2
+  Total Inventory Valuation : Rs. 15500.00
+
+[2] Invalid Records Detected:
+  - ID: P101 | Name: DuplicateMouse | Price: 400.00 | Stock: 10 -> Duplicate Product ID
+  - ID: P103 | Name: Monitor | Price: -5000.00 | Stock: -2 -> Non-positive price; Negative stock quantity
+
+[3] Items Requiring Replenishment (Stock < 10):
+  - P102 (Keyboard): Current stock = 5 (Need at least 5 more unit(s))
+==============================================================================

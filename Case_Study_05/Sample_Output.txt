@@ -1,0 +1,28 @@
+Case Study 05 - Verified Terminal Execution Output
+Test Scenario: Normal (Hollow Numeric Diamond, n=5)
+Sample Inputs Provided (in sequence):
+  Input 1: '1'
+  Input 2: '5'
+
+--- Program Output ---
+============================================================
+             ADVANCED NUMERIC PATTERN GENERATOR
+============================================================
+Available Patterns:
+  1. Hollow Numeric Diamond
+  2. Symmetric Palindromic Numeric Diamond
+Choose pattern (1 or 2): Enter half-height dimension n (2 to 9): 
+Generated Pattern (n = 5 ):
+
+        1 
+      2   2 
+    3       3 
+  4           4 
+5               5 
+  4           4 
+    3       3 
+      2   2 
+        1 
+
+Total rows printed: 9
+============================================================

@@ -1,0 +1,57 @@
+Case Study 09 - Verified Terminal Execution Output
+Test Scenario: Normal (3 students, 3 subjects with top performer & weak subject)
+Sample Inputs Provided (in sequence):
+  Input 1: '3'
+  Input 2: '3'
+  Input 3: 'Maths'
+  Input 4: 'Python'
+  Input 5: 'Physics'
+  Input 6: 'Ananya'
+  Input 7: '88'
+  Input 8: '92'
+  Input 9: '76'
+  Input 10: 'Rahul'
+  Input 11: '45'
+  Input 12: '55'
+  Input 13: '35'
+  Input 14: 'Sneha'
+  Input 15: '90'
+  Input 16: '85'
+  Input 17: '30'
+
+--- Program Output ---
+========================================================================
+                 STUDENT MARKS MATRIX ANALYSIS
+========================================================================
+Enter number of students (1 to 20): Enter number of subjects (1 to 10): 
+Enter Subject Names:
+  Subject 1 name:   Subject 2 name:   Subject 3 name: 
+--- Student 1 ---
+  Student name:   Marks in Maths (0 to 100):   Marks in Python (0 to 100):   Marks in Physics (0 to 100): 
+--- Student 2 ---
+  Student name:   Marks in Maths (0 to 100):   Marks in Python (0 to 100):   Marks in Physics (0 to 100): 
+--- Student 3 ---
+  Student name:   Marks in Maths (0 to 100):   Marks in Python (0 to 100):   Marks in Physics (0 to 100): 
+========================================================================
+                    ROW-WISE STUDENT PERFORMANCE
+========================================================================
+Student              Total   Average   Highest    Lowest  Result    
+------------------------------------------------------------------------
+Ananya              256.00     85.33     92.00     76.00  PASS      
+Rahul               135.00     45.00     55.00     35.00  FAIL      
+Sneha               205.00     68.33     90.00     30.00  FAIL      
+------------------------------------------------------------------------
+Top Performer(s) (Total = 256.00): Ananya
+
+========================================================================
+                    COLUMN-WISE SUBJECT ANALYSIS
+========================================================================
+Subject            Class Avg   Highest    Lowest    Pass Count
+------------------------------------------------------------------------
+Maths                  74.33     90.00     45.00         3/3
+Python                 77.33     92.00     55.00         3/3
+Physics                47.00     76.00     30.00         1/3
+------------------------------------------------------------------------
+Subjects with Low Average Performance (< 50.0):
+  - Physics (Average: 47.00)
+========================================================================

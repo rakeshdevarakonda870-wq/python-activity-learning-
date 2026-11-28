@@ -1,0 +1,40 @@
+Case Study 01 - Verified Terminal Execution Output
+Test Scenario: Normal (4 months with unusual jump)
+Sample Inputs Provided (in sequence):
+  Input 1: '4'
+  Input 2: '90'
+  Input 3: '150'
+  Input 4: '350'
+  Input 5: '210'
+
+--- Program Output ---
+============================================================
+       PROGRESSIVE ELECTRICITY BILLING SYSTEM
+============================================================
+Enter number of months to analyze (1 to 12): 
+--- Month 1 ---
+Enter electricity units consumed (>= 0): 
+--- Month 2 ---
+Enter electricity units consumed (>= 0): 
+--- Month 3 ---
+Enter electricity units consumed (>= 0): 
+--- Month 4 ---
+Enter electricity units consumed (>= 0): 
+==============================================================================
+                         MONTHLY ELECTRICITY BILL SUMMARY
+==============================================================================
+Month       Units    Energy(Rs)   Fixed(Rs)   Surcharge    Rebate    Total(Rs)
+------------------------------------------------------------------------------
+1           90.00        180.00       50.00        0.00      0.00       230.00
+2          150.00        375.00       50.00        0.00      0.00       425.00
+3          350.00       1375.00       50.00       68.75      0.00      1493.75
+4          210.00        600.00       50.00        0.00      0.00       650.00
+------------------------------------------------------------------------------
+Total Expenditure (4 months): Rs. 2798.75
+Average Monthly Bill          : Rs. 699.69
+Highest Bill Month            : Month 3 (Rs. 1493.75)
+
+--- Month-over-Month Increase Analysis (Threshold: > 25%) ---
+[ALERT] Unusual increase from Month 1 (Rs. 230.00) to Month 2 (Rs. 425.00): +84.78%
+[ALERT] Unusual increase from Month 2 (Rs. 425.00) to Month 3 (Rs. 1493.75): +251.47%
+==============================================================================

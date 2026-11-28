@@ -1,0 +1,7 @@
+# Test Cases — Case Study 10: Tuple-Based Product Catalogue Audit (PDF #49)
+
+| Test ID | Test Type | Inputs Provided | Expected Output | Actual Observed Result | Status |
+| :--- | :--- | :--- | :--- | :--- | :---: |
+| **TC-01** | Normal + Audit Mix | 4 records:<br>1: `P101`, `Mouse`, `450`, `25`<br>2: `P102`, `Keyboard`, `850`, `5`<br>3: `P101`, `DuplicateMouse`, `400`, `10`<br>4: `P103`, `Monitor`, `-5000`, `-2` | Valid: `P101` (₹`11250.00`), `P102` (₹`4250.00`, `REORDER`). Total value: ₹`15500.00`.<br>Invalid: Duplicate `P101`, and `P103` (non-positive price; negative stock).<br>Replenish: `P102` (need 5 more). | Exact table, Total Valuation ₹`15500.00`, both invalid records flagged with exact reasons, and `P102` flagged for replenishment (`5` more units). | **PASS** |
+| **TC-02** | Boundary Condition | 1 record: `P201`, `USB Drive`, `500`, `10` (exact reorder threshold `10`) | `stock_qty == 10` is NOT `< 10`, so Status is `OK`, Inventory Value ₹`5000.00`, no replenishment needed. | Status `OK`, Valuation ₹`5000.00`, invalid records: None, replenishment: None. | **PASS** |
+| **TC-03** | Invalid Format + Empty Fields | Count: `0` → `1`<br>ID: `""`, Name: `""`<br>Price: `abc` → `0`<br>Stock: `xyz` → `-1` | Rejects `0`, `abc`, `xyz`; audits `( "", "", 0.0, -1 )` and flags all 4 issues (Empty ID, Empty Name, Non-positive price, Negative stock). | Recovered from format errors and flagged all 4 audit errors on `<EMPTY>` record with `0` valid records. | **PASS** |

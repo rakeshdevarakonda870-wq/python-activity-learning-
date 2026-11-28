@@ -1,0 +1,48 @@
+Case Study 02 - Verified Terminal Execution Output
+Test Scenario: Normal (3 passengers, 350 km, AC 3-Tier, 1 cancellation)
+Sample Inputs Provided (in sequence):
+  Input 1: '3'
+  Input 2: '350'
+  Input 3: '2'
+  Input 4: 'Aarav'
+  Input 5: '24'
+  Input 6: 'N'
+  Input 7: 'Meera'
+  Input 8: '65'
+  Input 9: 'N'
+  Input 10: 'Rohan'
+  Input 11: '10'
+  Input 12: 'Y'
+
+--- Program Output ---
+=================================================================
+          RAILWAY FARE AND RESERVATION CALCULATOR
+=================================================================
+Enter number of passengers (1 to 10): Enter journey distance in km (> 0): 
+Select Travel Class:
+  1. Sleeper (SL)       - 1.0x base fare | Res. Fee: Rs. 20 | Cancel Penalty: Rs. 60
+  2. AC 3-Tier (3A)     - 2.2x base fare | Res. Fee: Rs. 40 | Cancel Penalty: Rs. 120
+  3. AC 2-Tier (2A)     - 3.0x base fare | Res. Fee: Rs. 50 | Cancel Penalty: Rs. 150
+Enter class choice (1, 2, or 3): 
+--- Passenger 1 Details ---
+Enter passenger name: Enter age (1 to 120): Is this ticket cancelled? (Y/N): 
+--- Passenger 2 Details ---
+Enter passenger name: Enter age (1 to 120): Is this ticket cancelled? (Y/N): 
+--- Passenger 3 Details ---
+Enter passenger name: Enter age (1 to 120): Is this ticket cancelled? (Y/N): 
+============================================================================================
+                              RAILWAY RESERVATION SUMMARY
+============================================================================================
+Distance: 350.00 km | Travel Class: AC 3-Tier (3A) | Base Class Fare: Rs. 792.00
+--------------------------------------------------------------------------------------------
+Name           Age  Concession          Fare(Rs)  ResFee  Paid(Rs)  Status     Penalty  Refund
+--------------------------------------------------------------------------------------------
+Aarav           24  Adult (0%)            792.00   40.00    832.00  Confirmed     0.00    0.00
+Meera           65  Senior (40%)          475.20   40.00    515.20  Confirmed     0.00    0.00
+Rohan           10  Child (50%)           396.00   40.00    436.00  Cancelled   120.00  316.00
+--------------------------------------------------------------------------------------------
+Total Amount Paid          : Rs. 1783.20
+Total Cancellation Penalty : Rs. 120.00
+Total Refund Issued        : Rs. 316.00
+Net Payable / Retained Fare: Rs. 1467.20
+============================================================================================
